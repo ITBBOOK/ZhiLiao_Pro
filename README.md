@@ -7,3 +7,5 @@ PDF/PDZ/PDG/UVZ/ZIP/RAR专用阅读器
 ![书库](assets/3.png)
 ![书库](assets/4.png)
 ![书库](assets/5.png)
+# 书籍信息数据+书签数据库
+![书库](assets/6.png)
